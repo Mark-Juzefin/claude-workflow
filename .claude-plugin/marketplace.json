@@ -1,0 +1,17 @@
+{
+  "name": "mark-plugins",
+  "owner": {
+    "name": "Mark Juzefin"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugins for structured feature development"
+  },
+  "plugins": [
+    {
+      "name": "feature-workflow",
+      "source": "./",
+      "description": "Learning-first workflow: plan before implement, track features, generate PRs",
+      "version": "1.0.0"
+    }
+  ]
+}

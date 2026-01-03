@@ -1,0 +1,8 @@
+{
+  "name": "feature-workflow",
+  "description": "Learning-first feature development workflow with planning phases, status tracking, and PR generation",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mark Juzefin"
+  }
+}
